@@ -42,7 +42,7 @@ $$
 
 ## Reproducing the Results
 
-Running `all_figures.m` regenerates every figure in the manuscript.
+Running `Fig2.m, Fig3.m, and Fig4.m` regenerates every figure in the manuscript.
 
 
 ## Contact
