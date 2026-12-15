@@ -36,8 +36,8 @@ $$
 
 ## Requirements
 
-- [MATLAB R2025a]
-- [MatCont 7p1, if bifurcation continuation is used]
+- MATLAB R2025a
+- MatCont 7p1, if bifurcation continuation is used
 
 
 ## Reproducing the Results
@@ -46,8 +46,7 @@ Running `all_figures.m` regenerates every figure in the manuscript.
 
 
 ## Contact
-[Welearegay Haftu Tesema],
-Department of Mathematics, 
-Mekelle University, 
-Ethiopia
-[welearegay.haftu@mu.edu.et]
+- Welearegay Haftu Tesema
+- Faculty of Mathematics and Statistics 
+- Mekelle University, Tigray, Ethiopia
+- welearegay.haftu@mu.edu.et
