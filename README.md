@@ -46,6 +46,8 @@ Running `all_figures.m` regenerates every figure in the manuscript.
 
 
 ## Contact
-
-[Name], Department of Mathematics, Mekelle University, Ethiopia
-[Email]
+[Welearegay Haftu Tesema],
+Department of Mathematics, 
+Mekelle University, 
+Ethiopia
+[welearegay.haftu@mu.edu.et]
